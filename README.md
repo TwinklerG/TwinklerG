@@ -10,4 +10,4 @@ I currently am an undergraduate student at [Nanjing University](https://www.nju.
 - [sglang](https://github.com/sgl-project/sglang) — A high-performance inference framework for LLMs and multimodal models. [#40515](https://github.com/sgl-project/sglang/pull/40515)
 - [perfetto](https://github.com/google/perfetto) — A system tracing, profiling, and performance analysis toolkit. [#7807](https://github.com/google/perfetto/pull/7807)
 - [pi-web](https://github.com/agegr/pi-web) — A web UI for the Pi coding agent. [#1074](https://github.com/agegr/pi-web/pull/1074)
-
+- [smg](https://github.com/smg-project/smg) - Engine-agnostic LLM gateway in Rust. [#10184](https://github.com/smg-project/smg/pull/10184), [#10183](https://github.com/smg-project/smg/pull/10183)
